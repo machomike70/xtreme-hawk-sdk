@@ -36,6 +36,7 @@ export class HawkClient {
   getToken(issuer: string, currency: string): Promise<Record<string, unknown>>;
   getTokenHistory(issuer: string, currency: string, opts?: TokenHistoryOptions): Promise<Record<string, unknown>>;
   getNft(nftId: string): Promise<Record<string, unknown>>;
+  getWalletNfts(account: string, opts?: { page?: number; perPage?: number; q?: string }): Promise<Record<string, unknown>>;
   checkStolen(nftId: string, wallet?: string): Promise<Record<string, unknown>>;
   getEvents(opts?: { fromLedger?: number; types?: string[]; limit?: number }): Promise<Record<string, unknown>>;
   buy(nftId: string, offerIndex?: string): Promise<Record<string, unknown>>;

@@ -84,6 +84,13 @@ class HawkClient:
     def get_nft(self, nft_id: str) -> dict[str, Any]:
         return self._req("GET", f"/v1/nft/{nft_id}")
 
+    def get_wallet_nfts(self, account: str, *, page: int = 1, per_page: int = 100, q: str = "") -> dict[str, Any]:
+        """NFTs held by a wallet, 100 per page (per_page max 200). Own XRPL node first, cached art and collection names."""
+        params: dict[str, Any] = {"page": page, "per_page": per_page}
+        if q:
+            params["q"] = q
+        return self._req("GET", f"/v1/wallets/{account}/nfts", params=params)
+
     def check_stolen(self, nft_id: str, wallet: str = "") -> dict[str, Any]:
         params = {"wallet": wallet} if wallet else None
         return self._req("GET", f"/v1/stolen/{nft_id}", params=params)

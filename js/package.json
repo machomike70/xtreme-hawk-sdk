@@ -1,6 +1,6 @@
 {
   "name": "@xtreme1/hawk-sdk",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Official JS/TS SDK for NFT Hawk XRPL NFT Data, Fungible Token Info & Price Charts, Real-Time WebSocket & 1% Broker Buy API",
   "type": "module",
   "main": "./index.js",

@@ -66,6 +66,13 @@ export class HawkClient {
     return this._req("GET", `/v1/nft/${encodeURIComponent(nftId)}`);
   }
 
+  /** NFTs held by a wallet, 100 per page (perPage max 200). Own XRPL node first, cached art and collection names. */
+  getWalletNfts(account, { page = 1, perPage = 100, q = "" } = {}) {
+    const qs = new URLSearchParams({ page: String(page), per_page: String(perPage) });
+    if (q) qs.set("q", q);
+    return this._req("GET", `/v1/wallets/${encodeURIComponent(account)}/nfts?${qs}`);
+  }
+
   checkStolen(nftId, wallet = "") {
     const qs = wallet ? `?wallet=${encodeURIComponent(wallet)}` : "";
     return this._req("GET", `/v1/stolen/${encodeURIComponent(nftId)}${qs}`);
