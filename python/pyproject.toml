@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xtreme-hawk-sdk"
+version = "1.1.1"
+description = "Official Python SDK for NFT Hawk XRPL NFT Data, Fungible Token Info & Price Charts, Real-Time WebSocket & 1% Broker Buy API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27.0", "websockets>=13.0"]
+
+[project.urls]
+Repository = "https://github.com/machomike70/xtreme-hawk-sdk"
+Homepage = "https://github.com/machomike70/xtreme-hawk-sdk#readme"
+Documentation = "https://hawk.xtremerippleprotocol.online/developers/"
+Issues = "https://github.com/machomike70/xtreme-hawk-sdk/issues"

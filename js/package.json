@@ -1,0 +1,34 @@
+{
+  "name": "@xtreme1/hawk-sdk",
+  "version": "1.1.1",
+  "description": "Official JS/TS SDK for NFT Hawk XRPL NFT Data, Fungible Token Info & Price Charts, Real-Time WebSocket & 1% Broker Buy API",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "keywords": [
+    "xrpl",
+    "nft",
+    "xrp",
+    "tokens",
+    "amm",
+    "charts",
+    "websocket",
+    "nft-hawk"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/machomike70/xtreme-hawk-sdk.git",
+    "directory": "js"
+  },
+  "homepage": "https://github.com/machomike70/xtreme-hawk-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/machomike70/xtreme-hawk-sdk/issues"
+  }
+}
