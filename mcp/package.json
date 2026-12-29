@@ -1,0 +1,49 @@
+{
+  "name": "@xtreme1/hawk-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for XTREME NFT Hawk — XRPL NFT floors, listings, hot lists, tokens, stolen checks, wallet NFTs, and in-house Hawk buy links.",
+  "mcpName": "io.github.machomike70/xtreme-hawk-mcp",
+  "type": "module",
+  "main": "src/hawk-tools.js",
+  "bin": {
+    "hawk-mcp": "bin/hawk-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "xrpl",
+    "xrp",
+    "nft",
+    "nft-hawk",
+    "xtreme-ripple-protocol",
+    "ai-agent",
+    "crypto"
+  ],
+  "author": "XTREME Ripple Protocol LLC",
+  "license": "MIT",
+  "homepage": "https://hawk.xtremerippleprotocol.online/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/machomike70/xtreme-hawk-sdk.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/machomike70/xtreme-hawk-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^3.25.0"
+  }
+}

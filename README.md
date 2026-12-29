@@ -134,6 +134,48 @@ Free-tier apps must show this badge in their footer.
 <a href="https://hawk.xtremerippleprotocol.online/" style="display:inline-block;max-width:100%;box-sizing:border-box;padding:5px 10px;border:1px solid rgba(47,216,255,0.35);border-radius:999px;background:#12141A;color:#DCE6F5;font:600 11px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;text-align:center;text-decoration:none;">Powered by XTREME Hawk · XTREME Ripple Protocol</a>
 ```
 
+
+## Use Hawk in your AI agent (MCP)
+
+Connect Claude Desktop, Cursor, or any Model Context Protocol (MCP) client directly to live XRPL NFT floors, for-sale listings, 24h hot lists, XRPL token prices & history, stolen-NFT checks, wallet NFTs, and in-house Hawk checkout links (1% broker fee, non-custodial Xaman signing — never holds keys or links to external marketplaces).
+
+- **Remote Streamable HTTP endpoint:** `https://hawk.xtremerippleprotocol.online/mcp`
+- **Stdio npm package:** `@xtreme1/hawk-mcp` (source in [`mcp/`](mcp/))
+- **Tools (12):** `get_collections`, `get_collection`, `get_nft`, `get_forsale`, `get_hot_list`, `get_tokens`, `get_token`, `get_token_history`, `check_stolen`, `get_events`, `get_wallet_nfts`, `get_buy_link`
+
+### Cursor / Remote Streamable HTTP (no install)
+
+```json
+{
+  "mcpServers": {
+    "xtreme-hawk": {
+      "url": "https://hawk.xtremerippleprotocol.online/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_OPTIONAL_HAWK_API_KEY"
+      }
+    }
+  }
+}
+```
+
+### Claude Desktop (stdio via `npx`)
+
+```json
+{
+  "mcpServers": {
+    "xtreme-hawk": {
+      "command": "npx",
+      "args": ["-y", "@xtreme1/hawk-mcp"],
+      "env": {
+        "HAWK_API_KEY": "YOUR_OPTIONAL_HAWK_API_KEY"
+      }
+    }
+  }
+}
+```
+
+Read tools work free (rate-limited). Passing an API key from the [developers page](https://hawk.xtremerippleprotocol.online/developers/) unlocks higher rate limits and live uncached REST responses.
+
 ## License
 
 [MIT](LICENSE)
