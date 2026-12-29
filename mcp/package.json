@@ -1,6 +1,6 @@
 {
   "name": "@xtreme1/hawk-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Model Context Protocol (MCP) server for XTREME NFT Hawk — XRPL NFT floors, listings, hot lists, tokens, stolen checks, wallet NFTs, and in-house Hawk buy links.",
   "mcpName": "io.github.machomike70/xtreme-hawk-mcp",
   "type": "module",
